@@ -43,6 +43,7 @@ No pairing is required in order to receive telemetry data or control the device.
 See the [support table](https://solixble.readthedocs.io/en/latest) in the documentation for feature support for particular devices.
 
 - C300(X)
+- C200 DC
 - C300(X) DC
 - C800(X)
 - C1000(X)

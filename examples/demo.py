@@ -15,6 +15,7 @@ from bleak import BLEDevice
 
 from SolixBLE import (
     C300,
+    C200DC,
     C300DC,
     C800,
     C1000,
@@ -31,6 +32,7 @@ from SolixBLE import (
 
 MODELS = {
     "C300": C300,
+    "C200DC": C200DC,
     "C300DC": C300DC,
     "C800": C800,
     "C1000": C1000,
